@@ -53,7 +53,11 @@ Create reusable families across seven disciplines with consistent parameters and
 
 ## Demonstration examples
 
-This portfolio is being developed with independently created examples using synthetic models and data. Employer source code, customer models and confidential project documents are not included. Examples are identified as demonstrations, with testing status documented separately.
+| Example | Scope | Status |
+|---|---|---|
+| [Model QA/QC — Parameter validation](examples/model-qa-demo.md) | Synthetic records, C# rules logic, expected issue report | Illustrative concept; not yet tested in Revit |
+
+Independent examples use synthetic models and data. Employer source code, customer models and confidential project documents are not included. Testing status is documented for each example.
 
 ## Availability & contact
 
